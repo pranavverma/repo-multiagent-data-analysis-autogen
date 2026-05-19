@@ -1,0 +1,14 @@
+# Ollama is used by default so no external API key is required.
+# To switch to OpenAI, change base_url to https://api.openai.com/v1,
+# set api_key to your real key, and pick a suitable model (e.g. gpt-4o).
+ollama:
+  base_url: "http://localhost:11434/v1"
+  api_key: "ollama"          # placeholder required by the OpenAI client
+  model: "llama3.2"
+  temperature: 0.2
+
+analysis:
+  work_dir: "work_dir"       # AutoGen writes and runs generated .py files here
+  output_dir: "outputs"      # charts are saved here as PNG
+  use_docker: false          # set true to sandbox code execution in Docker
+  max_rounds: 20             # hard cap on GroupChat turns
